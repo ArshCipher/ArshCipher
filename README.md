@@ -111,11 +111,6 @@ I build ML systems, post-quantum communication protocols, and real-time telemetr
 
 <div align="center">
 
-<img src="https://github-readme-stats-fast.vercel.app/api?username=ArshCipher&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats" />
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ArshCipher&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com/?user=ArshCipher&theme=tokyonight&hide_border=true" height="150" alt="GitHub Streak" />
 
 </div>
