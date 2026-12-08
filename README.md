@@ -1,15 +1,14 @@
-<div align="center">
-
-# Arshdeep Singh
-
-AI/ML Systems & Post-Quantum Cryptography
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img alt="Arshdeep Singh — AI/ML Systems / Post-Quantum Cryptography" src="./assets/banner-dark.svg" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
   <a href="mailto:arshdeep@ce.du.ac.in"><img src="https://img.shields.io/badge/Email-arshdeep%40ce.du.ac.in-blue?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Focus-Post--Quantum%20Crypto%20%7C%20AI%20Systems-purple?style=flat-square" alt="Focus" />
 </p>
-
-</div>
 
 ---
 
