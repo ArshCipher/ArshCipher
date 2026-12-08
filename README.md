@@ -1,37 +1,35 @@
 <div align="center">
 
-# 👋 Hi there, I'm Arshdeep
+# Arshdeep Singh
 
-### **AI/ML Systems Engineer & Post-Quantum Cryptography Researcher**
+AI/ML Systems & Post-Quantum Cryptography
 
 <p align="center">
   <a href="mailto:arshdeep@ce.du.ac.in"><img src="https://img.shields.io/badge/Email-arshdeep%40ce.du.ac.in-blue?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Focus-Post--Quantum%20Crypto%20%7C%20AI%20Systems-purple?style=flat-square" alt="Focus" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborations-success?style=flat-square" alt="Status" />
 </p>
-
----
 
 </div>
 
-## 🚀 About Me
+---
 
-I design and build production-grade **AI/ML architectures**, **post-quantum secure communication protocols**, and **real-time distributed robotics frameworks**. My work spans low-latency C++20 systems engineering, federated medical learning, and quantum-resistant network telemetry.
+## About
 
-* 🧠 **Specializations:** Post-Quantum Cryptography (NIST ML-KEM / ML-DSA), UAV Swarm Networks, Healthcare AI & Real-Time Distributed Telemetry.
-* 🛠️ **Engineering Principles:** Clean modular architectures, asynchronous event loops, zero-copy packet serialization, and hardware-validated security.
-* 💬 **Ask me about:** Lattice-based cryptography, D2D swarm routing, federated learning pipelines, and low-level socket programming.
+I build ML systems, post-quantum communication protocols, and real-time telemetry software. Most of my work sits at the intersection of C++20 systems programming, federated learning for healthcare, and network security.
+
+- **Focus areas:** Post-Quantum Cryptography (NIST ML-KEM / ML-DSA), UAV swarm networking, medical imaging & federated learning, and real-time telemetry.
+- **Interests:** Lattice-based cryptography, D2D routing, low-latency socket programming, and applied ML pipelines.
 
 ---
 
-## 🌟 Featured Projects
+## Selected Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ArshCipher/AETHER-PQ">🛸 AETHER-PQ</a></h3>
-      <p><b>Post-Quantum Secure UAV Swarm Telemetry & D2D Routing</b></p>
-      <p>Adaptive quantum-resistant communication framework for autonomous drone swarms. Integrates ML-KEM/Kyber hybrid key exchange, ML-DSA digital signatures, and an Adaptive Cryptographic Policy Engine (ACPE) with sub-4.2ms handshake latency.</p>
+      <h3><a href="https://github.com/ArshCipher/AETHER-PQ">AETHER-PQ</a></h3>
+      <p><b>Post-Quantum Telemetry & D2D Routing for UAV Swarms</b></p>
+      <p>C++20 communication framework for autonomous drone swarms using hybrid ML-KEM/X25519 key exchange, ML-DSA signatures, and an adaptive policy engine for tuning crypto overhead under link constraints.</p>
       <p>
         <img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
         <img src="https://img.shields.io/badge/Post--Quantum-FF6F00?style=flat-square" />
@@ -39,9 +37,9 @@ I design and build production-grade **AI/ML architectures**, **post-quantum secu
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ArshCipher/AyushNetra">🏥 AyushNetra</a></h3>
-      <p><b>AI-Enabled Healthcare Ecosystem & Hospital Management</b></p>
-      <p>Integrated intelligent healthcare platform delivering multilingual voice EHR in 22 languages, real-time regional disease outbreak forecasting (OutbreakNet), and personalized AYUSH treatment recommendations via federated learning.</p>
+      <h3><a href="https://github.com/ArshCipher/AyushNetra">AyushNetra</a></h3>
+      <p><b>Healthcare Analytics & Hospital Management Platform</b></p>
+      <p>Healthcare system supporting multilingual voice EHR in 22 Indian languages, disease outbreak forecasting (OutbreakNet), and AYUSH treatment recommendations trained with federated learning.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
@@ -51,9 +49,9 @@ I design and build production-grade **AI/ML architectures**, **post-quantum secu
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ArshCipher/MedoraAI">🔬 MedoraAI</a></h3>
-      <p><b>Hospital-Grade Medical Inference Server</b></p>
-      <p>Production-ready federated learning infrastructure with PACS/DICOM compatibility, radiologist review dashboard, and 15 specialized disease classification models achieving sub-2s response times under high concurrency.</p>
+      <h3><a href="https://github.com/ArshCipher/MedoraAI">MedoraAI</a></h3>
+      <p><b>Medical Image Inference & Federated Learning Server</b></p>
+      <p>FastAPI inference backend with PACS/DICOM/HL7 integration, a radiologist review queue, and 15 disease classification models with multi-hospital federated training support.</p>
       <p>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
         <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
@@ -61,9 +59,9 @@ I design and build production-grade **AI/ML architectures**, **post-quantum secu
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ArshCipher/FireWatch">🔥 FireWatch</a></h3>
+      <h3><a href="https://github.com/ArshCipher/FireWatch">FireWatch</a></h3>
       <p><b>Firefighter Physiological Telemetry & Safety Platform</b></p>
-      <p>Real-time emergency monitoring system built to NFPA 1582 medical thresholds. Continuous multi-sensor vital sign tracking, incident command center dashboards, and automated heat-distress escalation alerts.</p>
+      <p>Real-time vital-sign monitoring app built around NFPA 1582 thresholds, with command center dashboards, scenario simulation, and automated heat-distress alerting over WebSockets.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
@@ -73,9 +71,9 @@ I design and build production-grade **AI/ML architectures**, **post-quantum secu
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ArshCipher/FinSyncAI">💳 FinSyncAI</a></h3>
-      <p><b>Multi-Agent Financial Assistant Chatbot</b></p>
-      <p>Conversational loan assistance platform orchestrated with specialized AI agents (Sales, Verification, Underwriting, Sanction) with clean responsive UI and fast token streaming.</p>
+      <h3><a href="https://github.com/ArshCipher/FinSyncAI">FinSyncAI</a></h3>
+      <p><b>Multi-Agent Loan Assistant</b></p>
+      <p>Conversational loan origination app orchestrating separate sales, verification, underwriting, and sanction agents with client-side OCR and PDF sanction letter generation.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
@@ -83,9 +81,9 @@ I design and build production-grade **AI/ML architectures**, **post-quantum secu
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ArshCipher/logsentry">🛡️ logsentry</a></h3>
-      <p><b>Log Monitoring & Security Anomaly Detector</b></p>
-      <p>Lightweight, extensible Python engine for parsing continuous system and application logs, detecting anomalous intrusion patterns, and streaming alerts.</p>
+      <h3><a href="https://github.com/ArshCipher/logsentry">logsentry</a></h3>
+      <p><b>Real-Time Log Monitoring & Anomaly Detection</b></p>
+      <p>Python CLI for tailing system logs asynchronously, enriching IPs with GeoIP data, flagging anomalous login patterns with IsolationForest, and optionally blocking IPs via iptables.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/Security-E53935?style=flat-square" />
@@ -97,23 +95,19 @@ I design and build production-grade **AI/ML architectures**, **post-quantum secu
 
 ---
 
-## 💻 Tech Stack & Tooling
+## Tech Stack
 
-<div align="center">
-
-| Domain | Technologies & Frameworks |
+| Area | Tools & Frameworks |
 | :--- | :--- |
-| **Languages** | `C++20` • `Python` • `TypeScript` • `JavaScript` • `SQL` • `Bash` |
-| **Cryptography & Security** | `NIST PQC (ML-KEM, ML-DSA)` • `LibOQS` • `OpenSSL 3` • `AES-GCM` • `Network Protocol Engineering` |
-| **AI / Machine Learning** | `PyTorch` • `TensorFlow` • `Scikit-Learn` • `OpenCV` • `Pandas` • `NumPy` • `Federated Learning` |
-| **Web & Distributed Systems** | `FastAPI` • `React` • `Node.js` • `Express.js` • `Tailwind CSS` • `Vite` • `WebSockets` |
-| **DevOps & Embedded** | `Docker` • `CMake` • `Git` • `GitHub Actions` • `Linux (Ubuntu/Debian)` • `PACS/DICOM` |
-
-</div>
+| **Languages** | `C++20`, `Python`, `TypeScript`, `JavaScript`, `SQL`, `Bash` |
+| **Cryptography & Security** | `NIST PQC (ML-KEM, ML-DSA)`, `liboqs`, `OpenSSL 3`, `AES-GCM`, `Socket Programming` |
+| **ML / Data** | `PyTorch`, `TensorFlow`, `scikit-learn`, `OpenCV`, `Pandas`, `NumPy`, `Federated Learning` |
+| **Web & Backend** | `FastAPI`, `React`, `Node.js`, `Express`, `Tailwind CSS`, `Vite`, `WebSockets` |
+| **Infra & Tooling** | `Docker`, `CMake`, `Git`, `GitHub Actions`, `Linux`, `PACS/DICOM` |
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Stats
 
 <div align="center">
 
@@ -124,10 +118,4 @@ I design and build production-grade **AI/ML architectures**, **post-quantum secu
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ArshCipher&theme=tokyonight&hide_border=true" height="150" alt="GitHub Streak" />
 
-</div>
-
----
-
-<div align="center">
-  <sub>Crafted with passion for post-quantum security, scalable AI, and systems engineering.</sub>
 </div>
